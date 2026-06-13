@@ -101,7 +101,7 @@ QUERY_ANALYZER ──(simple)─────────────────
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/AnanthpaV/Agentic_RAG.git
+git clone https://github.com/vedakshari004/Agentic_RAG.git
 cd Agentic_RAG
 
 # 2. (Recommended) Create a virtual environment
@@ -462,8 +462,8 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 👤 Author
 
-**Inukollu Anantha Prakash Reddy**
-- GitHub: [@AnanthpaV](https://github.com/AnanthpaV)
+**Yeruva Vedakshari**
+- GitHub: [@vedakshari004](https://github.com/vedakshari004)
 
 ---
 
