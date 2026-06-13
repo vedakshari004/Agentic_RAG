@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is LangGraph and how does it work?",
+    "ground_truth": "LangGraph is a library for building stateful, multi-actor applications with LLMs using graph-based workflows."
+  },
+  {
+    "question": "Compare vector databases and traditional SQL databases",
+    "ground_truth": "Vector databases store high-dimensional embeddings for semantic search, while SQL databases store structured data in tables for exact queries."
+  },
+  {
+    "question": "How does RAG improve LLM accuracy?",
+    "ground_truth": "RAG (Retrieval Augmented Generation) improves accuracy by grounding LLM responses in retrieved external documents, reducing hallucinations."
+  },
+  {
+    "question": "What is the difference between semantic search and keyword search?",
+    "ground_truth": "Semantic search uses embeddings to find conceptually similar content, while keyword search matches exact words or phrases."
+  },
+  {
+    "question": "How do transformer models handle long context?",
+    "ground_truth": "Transformers use attention mechanisms that scale quadratically with sequence length; techniques like sliding windows and sparse attention address long contexts."
+  }
+]
